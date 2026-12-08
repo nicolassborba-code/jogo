@@ -1,0 +1,40 @@
+.tu{
+    position: absolute;
+}
+body {
+    margin: 0;
+    overflow: hidden;
+    background: #0d0d13;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+canvas {
+    display: block;
+    box-shadow: 0 0 30px rgba(0, 255, 255, 0.2);
+    background: #050508;
+    border: 2px solid white;
+}
+body{
+    background-image: ;
+}
+
+
+
+
+
+
+
+[
+
+
+
+
+
+
+
+    
+]
